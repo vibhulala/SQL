@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vibhulala/SQL/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0622-design-circular-queue](https://github.com/vibhulala/SQL/tree/master/0622-design-circular-queue) |
 | [0735-asteroid-collision](https://github.com/vibhulala/SQL/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/vibhulala/SQL/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/vibhulala/SQL/tree/master/0907-sum-of-subarray-minimums) |
@@ -92,14 +93,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/vibhulala/SQL/tree/master/0622-design-circular-queue) |
 | [1019-next-greater-node-in-linked-list](https://github.com/vibhulala/SQL/tree/master/1019-next-greater-node-in-linked-list) |
 ## Design
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/vibhulala/SQL/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/vibhulala/SQL/tree/master/0933-number-of-recent-calls) |
 ## Queue
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/vibhulala/SQL/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/vibhulala/SQL/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/vibhulala/SQL/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/vibhulala/SQL/tree/master/2073-time-needed-to-buy-tickets) |
