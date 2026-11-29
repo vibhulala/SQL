@@ -1,17 +1,12 @@
-from collections import deque
-
 class Solution:
     def timeRequiredToBuy(self, tickets, k):
-        q = deque(range(len(tickets)))
-        time = 0
+        t = 0
 
-        while q:
-            person = q.popleft()
+        for i in range(len(tickets)):
+            if i <= k:
+                t += min(tickets[i], tickets[k])
+            else:
+                t += min(tickets[i], tickets[k] - 1)
 
-            tickets[person] -= 1
-            time += 1
-
-            if tickets[person] > 0:
-                q.append(person)
-            elif person == k:
-                return time
+        return t
+        
