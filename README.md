@@ -111,4 +111,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/vibhulala/SQL/tree/master/0933-number-of-recent-calls) |
+## Math
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/vibhulala/SQL/tree/master/0326-power-of-three) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/vibhulala/SQL/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
