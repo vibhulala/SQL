@@ -5,13 +5,13 @@ class Solution {
             boolean alive = true;
 
             while(alive && !stack.isEmpty() && stack.peek()>0 && curr <0){
-                if(stack.peek() < -curr){
+                if(stack.peek() < -curr){  // stack.peek chota hai toh op
                     stack.pop();
                 }
-                else if(stack.peek() == -curr){
+                else if(stack.peek() == -curr){  // equal wale collision karenge 
                     stack.pop();
                     alive= false;
-                }else{
+                }else{ 
                     alive= false;
                 }
             }
