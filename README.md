@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1441-build-an-array-with-stack-operations](https://github.com/vibhulala/SQL/tree/master/1441-build-an-array-with-stack-operations) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/vibhulala/SQL/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/vibhulala/SQL/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1710-maximum-units-on-a-truck](https://github.com/vibhulala/SQL/tree/master/1710-maximum-units-on-a-truck) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/vibhulala/SQL/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2073-time-needed-to-buy-tickets](https://github.com/vibhulala/SQL/tree/master/2073-time-needed-to-buy-tickets) |
 ## Stack
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0950-reveal-cards-in-increasing-order](https://github.com/vibhulala/SQL/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/vibhulala/SQL/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/vibhulala/SQL/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [1710-maximum-units-on-a-truck](https://github.com/vibhulala/SQL/tree/master/1710-maximum-units-on-a-truck) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/vibhulala/SQL/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 ## String
 |  |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/vibhulala/SQL/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/vibhulala/SQL/tree/master/0402-remove-k-digits) |
 | [0649-dota2-senate](https://github.com/vibhulala/SQL/tree/master/0649-dota2-senate) |
+| [1710-maximum-units-on-a-truck](https://github.com/vibhulala/SQL/tree/master/1710-maximum-units-on-a-truck) |
 ## Dynamic Programming
 |  |
 | ------- |
