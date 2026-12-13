@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2544-alternating-digit-sum](https://github.com/vibhulala/SQL/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/vibhulala/SQL/tree/master/2652-sum-multiples) |
 | [3099-harshad-number](https://github.com/vibhulala/SQL/tree/master/3099-harshad-number) |
+| [3270-find-the-key-of-the-numbers](https://github.com/vibhulala/SQL/tree/master/3270-find-the-key-of-the-numbers) |
 ## Recursion
 |  |
 | ------- |
