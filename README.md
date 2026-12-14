@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/vibhulala/SQL/tree/master/0641-design-circular-deque) |
 | [0735-asteroid-collision](https://github.com/vibhulala/SQL/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/vibhulala/SQL/tree/master/0739-daily-temperatures) |
+| [0848-shifting-letters](https://github.com/vibhulala/SQL/tree/master/0848-shifting-letters) |
 | [0907-sum-of-subarray-minimums](https://github.com/vibhulala/SQL/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/vibhulala/SQL/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/vibhulala/SQL/tree/master/0922-sort-array-by-parity-ii) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/vibhulala/SQL/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/vibhulala/SQL/tree/master/0402-remove-k-digits) |
 | [0649-dota2-senate](https://github.com/vibhulala/SQL/tree/master/0649-dota2-senate) |
+| [0848-shifting-letters](https://github.com/vibhulala/SQL/tree/master/0848-shifting-letters) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/vibhulala/SQL/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/vibhulala/SQL/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/vibhulala/SQL/tree/master/1844-replace-all-digits-with-characters) |
@@ -215,4 +217,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0912-sort-an-array](https://github.com/vibhulala/SQL/tree/master/0912-sort-an-array) |
 | [1833-maximum-ice-cream-bars](https://github.com/vibhulala/SQL/tree/master/1833-maximum-ice-cream-bars) |
+## Prefix Sum
+|  |
+| ------- |
+| [0848-shifting-letters](https://github.com/vibhulala/SQL/tree/master/0848-shifting-letters) |
 <!---LeetCode Topics End-->
