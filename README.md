@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0649-dota2-senate](https://github.com/vibhulala/SQL/tree/master/0649-dota2-senate) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/vibhulala/SQL/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/vibhulala/SQL/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/vibhulala/SQL/tree/master/1844-replace-all-digits-with-characters) |
 | [2390-removing-stars-from-a-string](https://github.com/vibhulala/SQL/tree/master/2390-removing-stars-from-a-string) |
 | [3174-clear-digits](https://github.com/vibhulala/SQL/tree/master/3174-clear-digits) |
 ## Greedy
