@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1833-maximum-ice-cream-bars](https://github.com/vibhulala/SQL/tree/master/1833-maximum-ice-cream-bars) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/vibhulala/SQL/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2073-time-needed-to-buy-tickets](https://github.com/vibhulala/SQL/tree/master/2073-time-needed-to-buy-tickets) |
+| [2446-determine-if-two-events-have-conflict](https://github.com/vibhulala/SQL/tree/master/2446-determine-if-two-events-have-conflict) |
 ## Stack
 |  |
 | ------- |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/vibhulala/SQL/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/vibhulala/SQL/tree/master/1844-replace-all-digits-with-characters) |
 | [2390-removing-stars-from-a-string](https://github.com/vibhulala/SQL/tree/master/2390-removing-stars-from-a-string) |
+| [2446-determine-if-two-events-have-conflict](https://github.com/vibhulala/SQL/tree/master/2446-determine-if-two-events-have-conflict) |
 | [3174-clear-digits](https://github.com/vibhulala/SQL/tree/master/3174-clear-digits) |
 ## Greedy
 |  |
