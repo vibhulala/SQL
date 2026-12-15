@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0179-largest-number](https://github.com/vibhulala/SQL/tree/master/0179-largest-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vibhulala/SQL/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0435-non-overlapping-intervals](https://github.com/vibhulala/SQL/tree/master/0435-non-overlapping-intervals) |
 | [0622-design-circular-queue](https://github.com/vibhulala/SQL/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vibhulala/SQL/tree/master/0628-maximum-product-of-three-numbers) |
 | [0641-design-circular-deque](https://github.com/vibhulala/SQL/tree/master/0641-design-circular-deque) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0179-largest-number](https://github.com/vibhulala/SQL/tree/master/0179-largest-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vibhulala/SQL/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0435-non-overlapping-intervals](https://github.com/vibhulala/SQL/tree/master/0435-non-overlapping-intervals) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vibhulala/SQL/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/vibhulala/SQL/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/vibhulala/SQL/tree/master/0922-sort-array-by-parity-ii) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/vibhulala/SQL/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/vibhulala/SQL/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/vibhulala/SQL/tree/master/0402-remove-k-digits) |
+| [0435-non-overlapping-intervals](https://github.com/vibhulala/SQL/tree/master/0435-non-overlapping-intervals) |
 | [0649-dota2-senate](https://github.com/vibhulala/SQL/tree/master/0649-dota2-senate) |
 | [1710-maximum-units-on-a-truck](https://github.com/vibhulala/SQL/tree/master/1710-maximum-units-on-a-truck) |
 | [1833-maximum-ice-cream-bars](https://github.com/vibhulala/SQL/tree/master/1833-maximum-ice-cream-bars) |
@@ -133,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/vibhulala/SQL/tree/master/0392-is-subsequence) |
+| [0435-non-overlapping-intervals](https://github.com/vibhulala/SQL/tree/master/0435-non-overlapping-intervals) |
 | [0907-sum-of-subarray-minimums](https://github.com/vibhulala/SQL/tree/master/0907-sum-of-subarray-minimums) |
 | [1137-n-th-tribonacci-number](https://github.com/vibhulala/SQL/tree/master/1137-n-th-tribonacci-number) |
 ## Linked List
