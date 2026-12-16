@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/vibhulala/SQL/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/vibhulala/SQL/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/vibhulala/SQL/tree/master/0402-remove-k-digits) |
+| [0434-number-of-segments-in-a-string](https://github.com/vibhulala/SQL/tree/master/0434-number-of-segments-in-a-string) |
 | [0649-dota2-senate](https://github.com/vibhulala/SQL/tree/master/0649-dota2-senate) |
 | [0848-shifting-letters](https://github.com/vibhulala/SQL/tree/master/0848-shifting-letters) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/vibhulala/SQL/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
