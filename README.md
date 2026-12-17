@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/vibhulala/SQL/tree/master/0434-number-of-segments-in-a-string) |
 | [0520-detect-capital](https://github.com/vibhulala/SQL/tree/master/0520-detect-capital) |
 | [0649-dota2-senate](https://github.com/vibhulala/SQL/tree/master/0649-dota2-senate) |
+| [0796-rotate-string](https://github.com/vibhulala/SQL/tree/master/0796-rotate-string) |
 | [0848-shifting-letters](https://github.com/vibhulala/SQL/tree/master/0848-shifting-letters) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/vibhulala/SQL/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/vibhulala/SQL/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -236,4 +237,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0848-shifting-letters](https://github.com/vibhulala/SQL/tree/master/0848-shifting-letters) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/vibhulala/SQL/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
