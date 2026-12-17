@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/vibhulala/SQL/tree/master/0179-largest-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vibhulala/SQL/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/vibhulala/SQL/tree/master/0435-non-overlapping-intervals) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/vibhulala/SQL/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0622-design-circular-queue](https://github.com/vibhulala/SQL/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vibhulala/SQL/tree/master/0628-maximum-product-of-three-numbers) |
 | [0641-design-circular-deque](https://github.com/vibhulala/SQL/tree/master/0641-design-circular-deque) |
@@ -80,11 +81,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/vibhulala/SQL/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/vibhulala/SQL/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/vibhulala/SQL/tree/master/0387-first-unique-character-in-a-string) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/vibhulala/SQL/tree/master/0522-longest-uncommon-subsequence-ii) |
 ## Two Pointers
 |  |
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vibhulala/SQL/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/vibhulala/SQL/tree/master/0392-is-subsequence) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/vibhulala/SQL/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0922-sort-array-by-parity-ii](https://github.com/vibhulala/SQL/tree/master/0922-sort-array-by-parity-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vibhulala/SQL/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Binary Search
@@ -98,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/vibhulala/SQL/tree/master/0179-largest-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vibhulala/SQL/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/vibhulala/SQL/tree/master/0435-non-overlapping-intervals) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/vibhulala/SQL/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vibhulala/SQL/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/vibhulala/SQL/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/vibhulala/SQL/tree/master/0922-sort-array-by-parity-ii) |
@@ -121,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/vibhulala/SQL/tree/master/0434-number-of-segments-in-a-string) |
 | [0520-detect-capital](https://github.com/vibhulala/SQL/tree/master/0520-detect-capital) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/vibhulala/SQL/tree/master/0521-longest-uncommon-subsequence-i) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/vibhulala/SQL/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0649-dota2-senate](https://github.com/vibhulala/SQL/tree/master/0649-dota2-senate) |
 | [0796-rotate-string](https://github.com/vibhulala/SQL/tree/master/0796-rotate-string) |
 | [0848-shifting-letters](https://github.com/vibhulala/SQL/tree/master/0848-shifting-letters) |
