@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/vibhulala/SQL/tree/master/0402-remove-k-digits) |
 | [0434-number-of-segments-in-a-string](https://github.com/vibhulala/SQL/tree/master/0434-number-of-segments-in-a-string) |
 | [0520-detect-capital](https://github.com/vibhulala/SQL/tree/master/0520-detect-capital) |
+| [0521-longest-uncommon-subsequence-i](https://github.com/vibhulala/SQL/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0649-dota2-senate](https://github.com/vibhulala/SQL/tree/master/0649-dota2-senate) |
 | [0796-rotate-string](https://github.com/vibhulala/SQL/tree/master/0796-rotate-string) |
 | [0848-shifting-letters](https://github.com/vibhulala/SQL/tree/master/0848-shifting-letters) |
