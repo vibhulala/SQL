@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/vibhulala/SQL/tree/master/0014-longest-common-prefix) |
 | [0179-largest-number](https://github.com/vibhulala/SQL/tree/master/0179-largest-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vibhulala/SQL/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/vibhulala/SQL/tree/master/0435-non-overlapping-intervals) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/vibhulala/SQL/tree/master/0014-longest-common-prefix) |
 | [0179-largest-number](https://github.com/vibhulala/SQL/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/vibhulala/SQL/tree/master/0316-remove-duplicate-letters) |
 | [0383-ransom-note](https://github.com/vibhulala/SQL/tree/master/0383-ransom-note) |
@@ -247,4 +249,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/vibhulala/SQL/tree/master/0796-rotate-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/vibhulala/SQL/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
