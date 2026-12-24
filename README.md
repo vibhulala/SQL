@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/vibhulala/SQL/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/vibhulala/SQL/tree/master/0064-minimum-path-sum) |
 | [0179-largest-number](https://github.com/vibhulala/SQL/tree/master/0179-largest-number) |
+| [0219-contains-duplicate-ii](https://github.com/vibhulala/SQL/tree/master/0219-contains-duplicate-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vibhulala/SQL/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/vibhulala/SQL/tree/master/0435-non-overlapping-intervals) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/vibhulala/SQL/tree/master/0522-longest-uncommon-subsequence-ii) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/vibhulala/SQL/tree/master/0219-contains-duplicate-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vibhulala/SQL/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/vibhulala/SQL/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/vibhulala/SQL/tree/master/0387-first-unique-character-in-a-string) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/vibhulala/SQL/tree/master/0219-contains-duplicate-ii) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/vibhulala/SQL/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 ## Bit Manipulation
 |  |
