@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/vibhulala/SQL/tree/master/0064-minimum-path-sum) |
 | [0179-largest-number](https://github.com/vibhulala/SQL/tree/master/0179-largest-number) |
 | [0219-contains-duplicate-ii](https://github.com/vibhulala/SQL/tree/master/0219-contains-duplicate-ii) |
+| [0228-summary-ranges](https://github.com/vibhulala/SQL/tree/master/0228-summary-ranges) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vibhulala/SQL/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/vibhulala/SQL/tree/master/0435-non-overlapping-intervals) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/vibhulala/SQL/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
