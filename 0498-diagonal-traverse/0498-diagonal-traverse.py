@@ -1,24 +1,40 @@
 class Solution:
-    def findDiagonalOrder(self, mat: List[List[int]]) -> List[int]:
+    def findDiagonalOrder(self, mat: list[list[int]]) -> list[int]:
 
         rows = len(mat)
         cols = len(mat[0])
 
-        result = []
+        res = []
+        r, c = 0, 0
 
-        for d in range(rows + cols - 1):
+        for _ in range(rows * cols):
 
-            diagonal = []
+            res.append(mat[r][c])
 
-            for i in range(rows):
-                j = d - i
+            # Up-Right direction (even)
+            if (r + c) % 2 == 0:
 
-                if 0 <= j < cols:
-                    diagonal.append(mat[i][j])
+                if c == cols - 1:
+                    r += 1
 
-            if d % 2 == 0:
-                diagonal.reverse()
+                elif r == 0:
+                    c += 1
 
-            result.extend(diagonal)
+                else:
+                    r -= 1
+                    c += 1
 
-        return result
+            # Down-Left direction (odd)
+            else:
+
+                if r == rows - 1:
+                    c += 1
+
+                elif c == 0:
+                    r += 1
+
+                else:
+                    r += 1
+                    c -= 1
+
+        return res
