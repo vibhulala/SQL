@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/vibhulala/SQL/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/vibhulala/SQL/tree/master/0064-minimum-path-sum) |
 | [0179-largest-number](https://github.com/vibhulala/SQL/tree/master/0179-largest-number) |
+| [0215-kth-largest-element-in-an-array](https://github.com/vibhulala/SQL/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/vibhulala/SQL/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/vibhulala/SQL/tree/master/0228-summary-ranges) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vibhulala/SQL/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/vibhulala/SQL/tree/master/0056-merge-intervals) |
 | [0179-largest-number](https://github.com/vibhulala/SQL/tree/master/0179-largest-number) |
+| [0215-kth-largest-element-in-an-array](https://github.com/vibhulala/SQL/tree/master/0215-kth-largest-element-in-an-array) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vibhulala/SQL/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/vibhulala/SQL/tree/master/0435-non-overlapping-intervals) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/vibhulala/SQL/tree/master/0522-longest-uncommon-subsequence-ii) |
@@ -240,10 +242,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/vibhulala/SQL/tree/master/0215-kth-largest-element-in-an-array) |
 | [0912-sort-an-array](https://github.com/vibhulala/SQL/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/vibhulala/SQL/tree/master/0215-kth-largest-element-in-an-array) |
 | [0912-sort-an-array](https://github.com/vibhulala/SQL/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
@@ -292,4 +296,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0463-island-perimeter](https://github.com/vibhulala/SQL/tree/master/0463-island-perimeter) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/vibhulala/SQL/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
