@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/vibhulala/SQL/tree/master/0435-non-overlapping-intervals) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/vibhulala/SQL/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0463-island-perimeter](https://github.com/vibhulala/SQL/tree/master/0463-island-perimeter) |
+| [0498-diagonal-traverse](https://github.com/vibhulala/SQL/tree/master/0498-diagonal-traverse) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/vibhulala/SQL/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0622-design-circular-queue](https://github.com/vibhulala/SQL/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vibhulala/SQL/tree/master/0628-maximum-product-of-three-numbers) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0498-diagonal-traverse](https://github.com/vibhulala/SQL/tree/master/0498-diagonal-traverse) |
 | [0735-asteroid-collision](https://github.com/vibhulala/SQL/tree/master/0735-asteroid-collision) |
 | [0946-validate-stack-sequences](https://github.com/vibhulala/SQL/tree/master/0946-validate-stack-sequences) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/vibhulala/SQL/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0064-minimum-path-sum](https://github.com/vibhulala/SQL/tree/master/0064-minimum-path-sum) |
 | [0463-island-perimeter](https://github.com/vibhulala/SQL/tree/master/0463-island-perimeter) |
+| [0498-diagonal-traverse](https://github.com/vibhulala/SQL/tree/master/0498-diagonal-traverse) |
 ## Depth-First Search
 |  |
 | ------- |
