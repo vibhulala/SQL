@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0649-dota2-senate](https://github.com/vibhulala/SQL/tree/master/0649-dota2-senate) |
 | [0796-rotate-string](https://github.com/vibhulala/SQL/tree/master/0796-rotate-string) |
 | [0848-shifting-letters](https://github.com/vibhulala/SQL/tree/master/0848-shifting-letters) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/vibhulala/SQL/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/vibhulala/SQL/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/vibhulala/SQL/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/vibhulala/SQL/tree/master/1844-replace-all-digits-with-characters) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0326-power-of-three](https://github.com/vibhulala/SQL/tree/master/0326-power-of-three) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vibhulala/SQL/tree/master/0628-maximum-product-of-three-numbers) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/vibhulala/SQL/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/vibhulala/SQL/tree/master/1137-n-th-tribonacci-number) |
 | [1688-count-of-matches-in-tournament](https://github.com/vibhulala/SQL/tree/master/1688-count-of-matches-in-tournament) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vibhulala/SQL/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -309,9 +311,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/vibhulala/SQL/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vibhulala/SQL/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/vibhulala/SQL/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vibhulala/SQL/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
