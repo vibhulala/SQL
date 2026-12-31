@@ -218,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/vibhulala/SQL/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [2169-count-operations-to-obtain-zero](https://github.com/vibhulala/SQL/tree/master/2169-count-operations-to-obtain-zero) |
 | [2413-smallest-even-multiple](https://github.com/vibhulala/SQL/tree/master/2413-smallest-even-multiple) |
+| [2469-convert-the-temperature](https://github.com/vibhulala/SQL/tree/master/2469-convert-the-temperature) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/vibhulala/SQL/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2544-alternating-digit-sum](https://github.com/vibhulala/SQL/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/vibhulala/SQL/tree/master/2652-sum-multiples) |
