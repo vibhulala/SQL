@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1071-greatest-common-divisor-of-strings](https://github.com/vibhulala/SQL/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/vibhulala/SQL/tree/master/1137-n-th-tribonacci-number) |
 | [1688-count-of-matches-in-tournament](https://github.com/vibhulala/SQL/tree/master/1688-count-of-matches-in-tournament) |
+| [1952-three-divisors](https://github.com/vibhulala/SQL/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vibhulala/SQL/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/vibhulala/SQL/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [2169-count-operations-to-obtain-zero](https://github.com/vibhulala/SQL/tree/master/2169-count-operations-to-obtain-zero) |
@@ -309,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/vibhulala/SQL/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vibhulala/SQL/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/vibhulala/SQL/tree/master/2413-smallest-even-multiple) |
 ## Euclidean Algorithm
@@ -325,4 +327,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/vibhulala/SQL/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+## Enumeration
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/vibhulala/SQL/tree/master/1952-three-divisors) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/vibhulala/SQL/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/vibhulala/SQL/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
