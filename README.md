@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/vibhulala/SQL/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1710-maximum-units-on-a-truck](https://github.com/vibhulala/SQL/tree/master/1710-maximum-units-on-a-truck) |
 | [1833-maximum-ice-cream-bars](https://github.com/vibhulala/SQL/tree/master/1833-maximum-ice-cream-bars) |
+| [1859-sorting-the-sentence](https://github.com/vibhulala/SQL/tree/master/1859-sorting-the-sentence) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/vibhulala/SQL/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/vibhulala/SQL/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/vibhulala/SQL/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/vibhulala/SQL/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/vibhulala/SQL/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/vibhulala/SQL/tree/master/1844-replace-all-digits-with-characters) |
+| [1859-sorting-the-sentence](https://github.com/vibhulala/SQL/tree/master/1859-sorting-the-sentence) |
 | [2390-removing-stars-from-a-string](https://github.com/vibhulala/SQL/tree/master/2390-removing-stars-from-a-string) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/vibhulala/SQL/tree/master/2446-determine-if-two-events-have-conflict) |
 | [3174-clear-digits](https://github.com/vibhulala/SQL/tree/master/3174-clear-digits) |
@@ -340,4 +342,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/vibhulala/SQL/tree/master/1952-three-divisors) |
+## Bubble Sort
+|  |
+| ------- |
+| [1859-sorting-the-sentence](https://github.com/vibhulala/SQL/tree/master/1859-sorting-the-sentence) |
 <!---LeetCode Topics End-->
